@@ -1,4 +1,6 @@
-const API_URL = process.env.ZODBACK_API_URL || process.env.NEXT_PUBLIC_ZODBACK_API_URL || 'https://api.zoddev.site';
+import { getCvApiBaseUrl } from './api-base-url';
+
+const API_URL = getCvApiBaseUrl();
 const API_TOKEN = process.env.ZODBACK_API_TOKEN || process.env.NEXT_PUBLIC_ZODBACK_API_TOKEN || '';
 
 interface FetchOptions {

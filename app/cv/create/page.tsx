@@ -92,7 +92,7 @@ export default function CreateCvPage() {
               <input
                 name="email"
                 type="email"
-                defaultValue="jeanpierre@zoddev.site"
+                defaultValue="jeanpierre@zodev.live"
                 className="w-full px-3 py-2 border border-[var(--border)] rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-[var(--primary)]"
               />
             </div>

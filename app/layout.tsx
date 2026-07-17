@@ -30,7 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </main>
         <footer className="border-t border-[var(--border)] mt-16">
           <div className="max-w-5xl mx-auto px-6 py-6 text-center text-sm text-[var(--text-muted)]">
-            Propulsé par <a href="https://zoddev.site" className="text-[var(--primary)] hover:underline">ZodBack</a>
+            Propulsé par <a href="https://zodev.live" className="text-[var(--primary)] hover:underline">ZodBack</a>
           </div>
         </footer>
       </body>

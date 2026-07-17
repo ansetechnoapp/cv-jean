@@ -1,4 +1,5 @@
 import { getCvById, type Cv, type CvSection } from '@/lib/api';
+import { getCvApiBaseUrl } from '@/lib/api-base-url';
 import Link from 'next/link';
 import { CvActions } from './actions';
 
@@ -159,7 +160,7 @@ export default async function CvDetailPage({ params }: { params: Promise<{ id: s
           <p className="text-sm text-green-700">
             Ce CV est public. Lien de partage :{' '}
             <a
-              href={`${process.env.NEXT_PUBLIC_ZODBACK_API_URL || 'https://api.zoddev.site'}/api/cv/v1/public/${cv.publicToken}/html`}
+              href={`${getCvApiBaseUrl()}/api/cv/v1/public/${cv.publicToken}/html`}
               className="underline font-mono"
               target="_blank"
             >
